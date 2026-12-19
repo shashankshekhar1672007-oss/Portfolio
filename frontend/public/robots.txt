@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://synmorphic.vercel.app/sitemap.xml
+Sitemap: https://portfolio-omega-sepia-38.vercel.app/sitemap.xml
